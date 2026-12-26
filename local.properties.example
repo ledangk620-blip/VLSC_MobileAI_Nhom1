@@ -1,0 +1,8 @@
+## File cấu hình mẫu cho dự án StudySnap AI
+# Vui lòng copy file này thành local.properties và điền API Key cá nhân của bạn.
+
+# Đường dẫn SDK Android (Android Studio tự tạo khi mở dự án)
+sdk.dir=C\:\\Users\\YOUR_USERNAME\\AppData\\Local\\Android\\Sdk
+
+# Gemini API Key (Đăng ký miễn phí tại https://aistudio.google.com/app/apikey)
+GEMINI_API_KEY=AIzaSyYourGeminiApiKeyHere
